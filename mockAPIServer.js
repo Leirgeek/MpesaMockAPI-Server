@@ -170,7 +170,7 @@ app.post('/api/telkom/b2c', (req, res) => {
 // SERVER START
 // =======================
 app.listen(PORT, () => {
-    console.log(`\n🚀 Unified Kenyan Mobile Money Mock API running on port ${PORT}`);
+    console.log(`\n Unified Kenyan Mobile Money Mock API running on port ${PORT}`);
     console.log(`----------------------------------------------------------`);
     console.log(`[POST] Safaricom B2C:      http://localhost:${PORT}/api/safaricom/b2c`);
     console.log(`[POST] Safaricom Merchant: http://localhost:${PORT}/api/safaricom/merchant`);
